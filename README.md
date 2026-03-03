@@ -7,7 +7,7 @@ Installation
 
 Clone the repository:
 
-git clone [https://github.com/sweatydev/Laravel-Vue-booking.git](https://github.com/Hamzaelfihri/StayEase-FullStack-Hotel-Booking-Platform-Laravel-React-)
+git clone https://github.com/Hamzaelfihri/StayEase-FullStack-Hotel-Booking-Platform-Laravel-React-
 
 Then cd into the folder with this command:
 
